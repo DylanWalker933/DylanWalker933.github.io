@@ -1012,6 +1012,7 @@ about:
   icons:
     - { class: "iconfont icon-github-fill", link: "https://github.com/DylanWalker933", tip: "GitHub" }
     - { class: "iconfont icon-mail", link: "mailto:yangjikai25@gmail.com", tip: "Gmail" }
+    - { class: "iconfont icon-bilibili-fill", link: "https://space.bilibili.com/3546914968569938", tip: "B站" }
 
 
 #---------------------------
