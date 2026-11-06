@@ -772,7 +772,7 @@ post:
     # 指定的插件，需要同时设置对应插件的必要参数
     # The specified plugin needs to set the necessary parameters at the same time
     # Options: utterances | disqus | gitalk | valine | waline | changyan | livere | remark42 | twikoo | cusdis | giscus | discuss
-    type: utterances
+    type: gitalk
 
 
 #---------------------------
@@ -816,11 +816,11 @@ disqus:
 # Based on GitHub Issues
 # See: https://github.com/gitalk/gitalk#options
 gitalk:
-  clientID:
-  clientSecret:
-  repo:
-  owner:
-  admin: ['name']
+  clientID: Ov23lifTL8cIx7LhFzrO
+  clientSecret: 0b1979284c9c385fe70090da437dc1fe01b1c30f
+  repo: DylanWalker933/DylanWalker933.github.io
+  owner: DylanWalker933
+  admin: ['DylanWalker933']
   language: zh-CN
   labels: ['Gitalk']
   perPage: 10
